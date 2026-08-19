@@ -1,0 +1,7 @@
+V1 {
+    global: versioned_value;
+};
+
+V2 {
+    global: versioned_value;
+} V1;
